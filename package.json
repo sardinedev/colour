@@ -66,7 +66,7 @@
 		"size-limit": "14.3.0",
 		"typescript": "7.0.2",
 		"unplugin-dts": "1.1.2",
-		"vite": "8.3.8",
+		"vite": "8.4.0",
 		"vitest": "5.1.2"
 	},
 	"overrides": {
